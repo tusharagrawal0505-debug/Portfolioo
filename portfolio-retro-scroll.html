@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tushar Agrawal — Portfolio</title>
+<meta name="description" content="Portfolio of Tushar Agrawal, MBA student and BBA graduate in marketing, sales and client relationships.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900;1,600&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('tp_theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--bg:#F3EBDD;--paper:#FBF6EA;--ink:#231F1B;--mute:#5E554B;--acd:#A43F17;--or:#D9622B;--mu:#E7B23C;--te:#2F6F6B;--news:#EADFC8;--line:#231f1b33;--sh:var(--ink);--sa:var(--or);
+--noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+:root[data-theme=dark]{--bg:#1B1A17;--paper:#26231F;--ink:#F3EBDD;--mute:#B9AE9E;--acd:#F08A5B;--te:#4FA39B;--news:#302C27;--line:#f3ebdd33}
+[data-theme=dark] .slide{--sh:var(--sa)}
+.slide:nth-child(3n+1){--sa:var(--or)}.slide:nth-child(3n+2){--sa:var(--mu)}.slide:nth-child(3n){--sa:var(--te)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 17px/1.6 'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:900;letter-spacing:-.02em;line-height:1.04}
+h1{font-size:clamp(44px,7vw,88px)}h2{font-size:clamp(34px,5vw,56px)}h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
+.hand{font:italic 600 21px Fraunces,Georgia,serif;color:var(--acd)}
+.type,.btn,.tag{font-family:'Space Mono',monospace}
+.mute{color:var(--mute)}
+.top{position:fixed;inset:0 0 auto;z-index:30;height:62px;padding:0 22px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--paper);border-bottom:2px solid var(--ink)}
+.top::after{content:'';position:absolute;left:0;right:0;top:100%;height:9px;background:linear-gradient(var(--or) 0 33.3%,var(--mu) 33.3% 66.6%,var(--te) 66.6%)}
+.top b{font:900 22px Fraunces,Georgia,serif;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.top b::before{content:'';width:18px;height:18px;border-radius:50%;background:var(--or);border:2px solid var(--ink)}
+#dots{display:flex;gap:9px}
+#dots button{width:14px;height:14px;border-radius:50%;border:2px solid var(--ink);background:var(--paper);cursor:pointer;padding:0;transition:transform .2s}
+#dots button.on{background:var(--or);transform:scale(1.25)}
+.tr{display:flex;align-items:center;gap:8px}
+#pg{font:700 13px 'Space Mono',monospace;color:var(--mute)}
+.btn{font-weight:700;font-size:13px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;text-decoration:none;display:inline-block;box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.pri{background:var(--mu);color:#231F1B}
+#deck{display:block}
+.slide{position:relative;overflow:hidden;display:flex;background:var(--noise),var(--bg)}
+.slide:first-child{min-height:100dvh}
+.slide+.slide{border-top:2px solid var(--ink)}
+.slide+.slide::before{content:'';position:absolute;left:0;right:0;top:0;height:9px;background:var(--sa);z-index:1}
+.si{margin:auto;width:100%;max-width:1120px;padding:96px 28px;position:relative;z-index:1}
+.slide:first-child .si{padding-top:116px}
+.dec{position:absolute;width:var(--w,100px);height:var(--w,100px);pointer-events:none;z-index:0}
+.dec.ar{height:calc(var(--w)/2)}
+.dots{position:absolute;width:150px;height:150px;pointer-events:none;background:radial-gradient(var(--ink) 2.2px,transparent 2.8px) 0 0/15px 15px;opacity:.22}
+.pp{position:relative;transition:transform .2s}
+.pp>.in{background:var(--paper);border:2px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--sh);padding:28px;transition:box-shadow .2s}
+.pp:hover{transform:translate(-3px,-3px)}.pp:hover>.in{box-shadow:9px 9px 0 var(--sh)}
+.slide:not(.act) .pp,.slide:not(.act) .stamp{opacity:0}
+.slide.act .pp,.slide.act .stamp{animation:settle .7s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0)*110ms)}
+@keyframes settle{from{opacity:0;transform:translateY(34px)}}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:34px;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.head .hand{display:block;margin-top:6px}
+.cover{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:center}
+.cover h1{text-shadow:4px 4px 0 var(--sa)}
+.cover .t .in{padding:46px 40px}
+.cover .t p{max-width:38ch;margin-top:14px}
+.portrait>.in{background:var(--sa);padding:14px}
+.portrait.off{display:none}body.editing .portrait.off{display:block;opacity:.4}
+.slot{position:relative;border:2px solid var(--ink);border-radius:10px;background:radial-gradient(var(--line) 1.5px,transparent 2px) 0 0/12px 12px,var(--news);min-height:170px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot img:not([src]){display:none}.slot.has .ph{display:none}
+.ph{font:13px 'Space Mono',monospace;color:var(--mute);text-align:center;padding:10px}
+.slotbar{position:absolute;left:6px;bottom:6px;display:none;gap:6px;flex-wrap:wrap;z-index:2}body.editing .slotbar{display:flex}
+.slotbar .btn{padding:3px 9px;font-size:12px}
+.portrait .slot{height:380px;border-radius:999px 999px 10px 10px}
+.stamps{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;align-content:center}
+.stamp{width:150px;height:150px;border-radius:50%;border:2px solid var(--ink);display:grid;place-content:center;text-align:center;color:#231F1B;background:var(--mu);box-shadow:5px 5px 0 var(--sh);line-height:1.15;padding:10px}
+.stamp:nth-child(2){background:#EE8F62}.stamp:nth-child(3){background:#8FC4B9}
+.stamp b{font:900 38px Fraunces,Georgia,serif}.stamp span{font-size:15px}
+.job>.in{border-left:14px solid var(--sa)}
+.badge{display:inline-block;font:700 12px 'Space Mono',monospace;background:var(--ink);color:var(--paper);padding:3px 11px;border-radius:999px;margin-bottom:12px}
+.org{color:var(--acd);font-weight:700}
+.job ul{margin:12px 0 0 20px}.job li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chips span{background:var(--mu);color:#231F1B;border:2px solid var(--ink);border-radius:999px;padding:3px 15px;font-weight:700}
+.chips span:nth-child(3n+2){background:#EE8F62}.chips span:nth-child(3n){background:#8FC4B9}
+.col{display:flex;flex-direction:column;gap:34px}
+.pc .slot{height:190px;margin-bottom:14px}.cc .slot{height:150px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{font-size:11px;font-weight:700;border:1.5px solid var(--ink);border-radius:999px;padding:1px 10px}
+.pc p.s,.cc .note{color:var(--mute);font-size:16px;margin-top:6px}
+.cc .org{margin-top:4px}.cc .meta{font:13px 'Space Mono',monospace;color:var(--mute);margin:4px 0}
+.cbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.eo{display:none;gap:8px;flex-wrap:wrap}body.editing .eo{display:flex}
+.card-c .in{display:grid;grid-template-columns:1fr 1.2fr;padding:0;overflow:hidden}
+.card-c .in>div:nth-child(2){background:var(--sa);color:#231F1B;padding:46px 36px}
+.card-c .in>div:nth-child(2) .hand,.card-c .mute{color:#231F1B}
+.card-c .in>div:nth-child(3){padding:36px}
+.card-c .row{border-bottom:2px dotted var(--line);padding:12px 0}.card-c .row:last-child{border:0}
+.card-c .row small{display:block;font:13px 'Space Mono',monospace;color:var(--mute)}
+.card-c a.v,.card-c .v{font-weight:700;font-size:20px;text-decoration:none;word-break:break-word}
+.card-c .btn{margin-top:8px}
+.pm{position:absolute;right:-14px;top:-20px;width:86px;height:86px;border:2px solid var(--ink);background:var(--mu);color:#231F1B;border-radius:50%;display:grid;place-content:center;text-align:center;font:700 12px 'Space Mono',monospace;transform:rotate(12deg);z-index:2;box-shadow:3px 3px 0 var(--ink)}
+#veil{position:fixed;inset:0;background:#000a;z-index:40;display:none}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(540px,100%);background:var(--paper);z-index:41;padding:28px;overflow:auto;transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);border-left:3px solid var(--ink)}
+body.dopen #veil{display:block}body.dopen #drawer{transform:none}
+#drawer h2{font-size:32px;margin:16px 0 18px}.df{border-top:2px dotted var(--line);padding:14px 0}.df h4{font:700 13px 'Space Mono',monospace;color:var(--acd);margin-bottom:4px}
+body.editing .ed{outline:1px dashed transparent;outline-offset:3px;cursor:text}body.editing .ed:hover{outline-color:var(--or)}body.editing .ed:focus{outline:2px solid var(--or)}
+#bar{position:fixed;right:14px;bottom:14px;z-index:50;background:var(--paper);border:2px solid var(--ink);border-radius:12px;padding:10px;display:flex;gap:8px;flex-wrap:wrap;max-width:min(440px,calc(100% - 28px));justify-content:flex-end;box-shadow:5px 5px 0 var(--ink)}
+#bar .x{display:none;gap:8px;flex-wrap:wrap;justify-content:flex-end}body.editing #bar .x{display:flex}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:8px;font:13px 'Space Mono',monospace;opacity:0;pointer-events:none;transition:.3s;z-index:60;max-width:90%;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%)}
+@media(max-width:900px){.cover,.g2,.card-c .in{grid-template-columns:1fr}.g3{grid-template-columns:1fr 1fr}.portrait{max-width:300px;margin:0 auto}}
+@media(max-width:620px){.g3{grid-template-columns:1fr}.top b,.dec,.dots,.pm{display:none}.si{padding:72px 16px}.slide:first-child .si{padding-top:100px}#pg{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.slide:not(.act) .pp,.slide:not(.act) .stamp{opacity:1}}
+.links{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+.links a{font:700 13px 'Space Mono',monospace;text-decoration:none;color:var(--mute);white-space:nowrap;padding:4px 0;border-bottom:3px solid transparent}
+.links a:hover{color:var(--ink)}.links a.on{color:var(--ink);border-color:var(--or)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="ar" viewBox="0 0 100 50"><g stroke="#231F1B" stroke-width="2"><path d="M1 50A49 49 0 0 1 99 50Z" fill="#D9622B"/><path d="M15 50A35 35 0 0 1 85 50Z" fill="#E7B23C"/><path d="M29 50A21 21 0 0 1 71 50Z" fill="#2F6F6B"/><path d="M41 50A9 9 0 0 1 59 50Z" fill="#F3EBDD"/></g></symbol>
+<symbol id="sn" viewBox="0 0 100 100"><g fill="#E7B23C" stroke="#231F1B" stroke-width="2"><rect id="ry" x="46" y="3" width="8" height="24" rx="4"/><use href="#ry" transform="rotate(45 50 50)"/><use href="#ry" transform="rotate(90 50 50)"/><use href="#ry" transform="rotate(135 50 50)"/><use href="#ry" transform="rotate(180 50 50)"/><use href="#ry" transform="rotate(225 50 50)"/><use href="#ry" transform="rotate(270 50 50)"/><use href="#ry" transform="rotate(315 50 50)"/></g><circle cx="50" cy="50" r="17" fill="#D9622B" stroke="#231F1B" stroke-width="2"/></symbol></defs></svg>
+
+<header class="top"><b>T. Agrawal</b><div class="links"><a class="nl" data-s="top" href="#top">Home</a><a class="nl" data-s="about" href="#about">About</a><a class="nl" data-s="experience" href="#experience">Experience</a><a class="nl" data-s="education" href="#education">Education</a><a class="nl" data-s="projects" href="#projects">Projects</a><a class="nl" data-s="certs" href="#certs">Certifications</a><a class="nl" data-s="contact" href="#contact">Contact</a></div><div class="tr"><button class="btn" data-act="theme" aria-label="Toggle light or dark">Day / Night</button></div></header>
+
+<main id="deck">
+<section class="slide" id="top" data-t="Cover"><svg class="dec" style="--w:90px;left:3%;top:92px"><use href="#sn"/></svg><svg class="dec ar" style="--w:200px;right:3%;bottom:40px"><use href="#ar"/></svg>
+<div class="si"><div class="cover">
+ <div class="pp portrait" id="portrait" style="--rot:-3deg"><div class="in" style="padding:14px 14px 34px"><div class="slot"><img alt="Portrait of Tushar Agrawal"><span class="ph">Portrait photo.<br>Edit Page, then Upload Image.</span><div class="slotbar"><button class="btn" data-act="up">Upload Image</button><button class="btn" data-act="rm">Remove Image</button></div></div><p class="type" style="text-align:center;margin-top:12px;font-weight:700">Portrait</p></div></div>
+ <div class="pp t" style="--rot:1deg"><div class="in"><span class="type mute ed">Portfolio &middot; Raipur, Chhattisgarh</span><h1 class="ed" style="margin-top:10px">Tushar Agrawal</h1><p class="ed" style="font-style:italic;font-size:21px">MBA Student (Pursuing) | BBA Graduate | Marketing, Sales &amp; Client Relationship Specialist</p><a class="btn pri nl" href="#about" style="margin-top:24px">Keep scrolling &darr;</a><div class="eo" style="justify-content:center;margin-top:10px"><button class="btn" data-act="hideport">Hide / show portrait</button></div></div></div>
+</div></div></section>
+
+<section class="slide" id="about" data-t="Introduction"><i class="dots" style="right:4%;top:92px"></i>
+<div class="si"><div class="g2" style="align-items:center">
+ <div class="pp" style="--rot:-1.5deg"><div class="in"><h2>Introduction</h2><p class="ed" style="margin-top:14px">Motivated MBA student with a Bachelor's degree in Business Administration (BBA) and practical experience in marketing, sales, and customer relationship management through internship and work in the printing industry. Eager to apply business knowledge, communication skills, and problem-solving abilities to contribute effectively to an organization's growth while continuously learning and developing professionally.</p></div></div>
+ <div class="stamps"><div class="stamp" style="--rot:-8deg"><b class="ed">6</b><span class="ed">months working</span></div><div class="stamp" style="--i:1;--rot:6deg"><b class="ed">1.5</b><span class="ed">months interning</span></div><div class="stamp" style="--i:2;--rot:-3deg"><b class="ed">MBA</b><span class="ed">LPU, pursuing</span></div></div>
+</div></div></section>
+
+<section class="slide" id="experience" data-t="Experience"><svg class="dec ar" style="--w:180px;left:2%;bottom:40px"><use href="#ar"/></svg>
+<div class="si"><div class="head"><div><h2>Experience</h2><span class="hand ed">at Kanak Products (Printing Press)</span></div></div>
+<div class="g2">
+ <article class="pp job"><div class="in"><span class="badge ed">Working experience &middot; 6 months</span><h3 class="ed">Marketing &amp; Sales Representative</h3><div class="org ed">Kanak Products (Printing Press)</div><ul><li class="ed">Managed customer inquiries and coordinated printing orders.</li><li class="ed">Maintained strong client relationships through regular communication.</li><li class="ed">Coordinated with the production team to ensure timely order delivery.</li></ul></div></article>
+ <article class="pp job" style="--i:1"><div class="in"><span class="badge ed">Internship &middot; 1.5 months</span><h3 class="ed">Marketing &amp; Sales Intern</h3><div class="org ed">Kanak Products (Printing Press)</div><ul><li class="ed">Assisted in marketing and sales activities for printing services.</li><li class="ed">Visited educational institutes to promote products and services.</li><li class="ed">Demonstrated product samples and explained printing solutions to customers.</li></ul></div></article>
+</div></div></section>
+
+<section class="slide" id="education" data-t="Education & Skills"><svg class="dec" style="--w:90px;right:3%;bottom:50px"><use href="#sn"/></svg>
+<div class="si"><div class="head"><div><h2>Education &amp; skills</h2><span class="hand">what I studied, what I do well</span></div></div>
+<div class="g2" style="align-items:start">
+ <div class="col">
+  <article class="pp"><div class="in"><span class="badge ed">Pursuing</span><h3 class="ed">Master of Business Administration (MBA)</h3><div class="org ed">Lovely Professional University (LPU)</div></div></article>
+  <article class="pp" style="--i:1"><div class="in"><span class="badge ed">2022&ndash;2025</span><h3 class="ed">Bachelor of Business Administration (BBA)</h3><div class="org ed">Institute of Technology and Management (ITM) University</div></div></article>
+ </div>
+ <div class="col">
+  <article class="pp" style="--i:2"><div class="in"><h3>Core skills</h3><div class="chips"><span class="ed">Marketing &amp; Sales</span><span class="ed">Customer Relationship Management</span><span class="ed">Business Communication</span><span class="ed">Teamwork</span></div></div></article>
+  <article class="pp" style="--i:3"><div class="in"><h3>Languages</h3><div class="chips"><span class="ed">English</span><span class="ed">Hindi</span></div></div></article>
+ </div>
+</div></div></section>
+
+<section class="slide" id="projects" data-t="Projects"><svg class="dec ar" style="--w:160px;right:3%;top:92px"><use href="#ar"/></svg>
+<div class="si"><div class="head"><div><h2>Projects</h2><span class="hand">snapshots from my work</span></div><div class="eo"><button class="btn pri" data-act="addp">+ Add Project Card</button></div></div><div class="g3" id="pgrid"></div></div></section>
+
+<section class="slide" id="certs" data-t="Certifications"><svg class="dec" style="--w:80px;right:3%;top:92px"><use href="#sn"/></svg>
+<div class="si"><div class="head"><div><h2>Certifications</h2><span class="hand">proof of learning</span></div><div class="eo"><button class="btn pri" data-act="addc">+ Add Certification</button></div></div><div class="g3" id="cgrid"></div></div></section>
+
+<section class="slide" id="contact" data-t="Contact"><svg class="dec ar" style="--w:170px;left:3%;bottom:40px"><use href="#ar"/></svg>
+<div class="si"><div class="pp card-c" style="--rot:-1deg"><div class="in"><div class="pm"><span>RAIPUR<br>C.G.</span></div>
+ <div><h2>Let&rsquo;s talk</h2><p class="hand" style="margin-top:12px">Write, ring, or drop a line.</p><p class="ed mute" style="margin-top:10px">Open to marketing, sales and client relationship roles.</p></div>
+ <div><div class="row"><small>Email</small><a class="v ed" href="mailto:tusharagrawal0505@gmail.com">tusharagrawal0505@gmail.com</a><br><button class="btn" data-act="copy">Copy email</button></div>
+ <div class="row"><small>Phone</small><a class="v ed" href="tel:+917999586284">79995-86284</a></div>
+ <div class="row"><small>Location</small><span class="v ed">Raipur, Chhattisgarh</span></div>
+ <div class="row"><small>Elsewhere</small><a class="v ed" data-act="link" href="https://www.linkedin.com/">LinkedIn (add link)</a><br><a class="v ed" data-act="link" href="https://www.behance.net/">Behance (add link)</a></div></div>
+</div></div></div></section>
+</main>
+
+<div id="veil" data-act="close"></div>
+<aside id="drawer" role="dialog" aria-modal="true" aria-label="Project details"><button class="btn" data-act="close">Close</button><h2 id="dt"></h2><div id="db"></div></aside>
+<div id="bar" role="toolbar" aria-label="Edit tools"><div class="x"><button class="btn" data-act="save">Save now</button><button class="btn" data-act="export">Download Updated HTML</button><button class="btn" data-act="reset">Reset to Default</button></div><button class="btn pri" data-act="edit" aria-pressed="false">Edit Page</button></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="file" accept="image/*" hidden>
+
+<script>
+const EXPORT=false,KEY='tp_retro_scroll_v1';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const deck=$('#deck');let editing=false,target=null,tmr,last=null;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const SLOT=l=>`<div class="slot"><img alt=""><span class="ph">${l}</span><div class="slotbar"><button class="btn" data-act="up">Upload Image</button><button class="btn" data-act="rm">Remove Image</button></div></div>`;
+const BAR='<span class="eo"><button class="btn" data-act="dup">Duplicate</button><button class="btn" data-act="del">Delete</button></span>';
+const FIELDS=['Objective / Context','Approach / Execution','Tools / Skills Used','Outcome / Impact'];
+const PROJ=[
+{t:'Institutional Outreach & Printing Solutions Pitch',tags:['Marketing','Field Sales','B2B'],s:'Visited educational institutes for Kanak Products, demonstrating print samples and explaining printing solutions. [Add exact numbers: institutes visited, leads, orders.]',d:['Introduce Kanak Products\u2019 printing services to educational institutes and generate qualified leads. [Add context.]','Visited institutes in person, demonstrated product samples and explained printing solutions to decision makers. [Add details.]','Product demonstrations, business communication, relationship building. [Add tools.]','[Add outcome: inquiries generated, orders won, feedback received.]']},
+{t:'Order Coordination & Client Retention Workflow',tags:['CRM','Operations','Retention'],s:'Handled customer inquiries and coordinated printing orders with the production team, keeping clients updated so orders were delivered on time. [Add specifics.]',d:['Keep clients satisfied and returning by managing inquiries and order timelines. [Add context.]','Logged inquiries, coordinated with production, followed up regularly with clients until delivery. [Add steps.]','Customer relationship management, communication, teamwork. [Add tools.]','[Add outcome: on-time delivery rate, repeat orders, client feedback.]']},
+{t:'MBA Academic / Capstone / Strategy Project \u2014 [Add Title]',tags:['MBA','[Add tags]'],s:'[Placeholder] Add a short summary of your MBA academic, capstone or strategy project.',d:['[Add objective and context.]','[Add approach and execution.]','[Add tools and skills used.]','[Add outcome and impact.]']}];
+const CERT=[{t:'[Certificate Title]',o:'[Issuing Organization]',m:'[Date / Credential ID]',n:'[Add a short note or credential link.]'},{t:'[Certificate Title]',o:'[Issuing Organization]',m:'[Date / Credential ID]',n:'[Add a short note or credential link.]'}];
+const projHTML=p=>`<article class="pp pc"><div class="in">${SLOT('Project visual')}<div class="tags">${p.tags.map(t=>`<span class="tag ed">${esc(t)}</span>`).join('')}</div><h3 class="ed">${esc(p.t)}</h3><p class="s ed">${esc(p.s)}</p><div class="cbar"><button class="btn" data-act="view">View Details</button>${BAR}</div><div class="det" hidden>${FIELDS.map((f,i)=>`<div data-k="${f}">${esc(p.d[i])}</div>`).join('')}</div></div></article>`;
+const certHTML=c=>`<article class="pp cc"><div class="in">${SLOT('Certificate / badge image')}<h3 class="ed" style="margin-top:14px">${esc(c.t)}</h3><div class="org ed">${esc(c.o)}</div><div class="meta ed">${esc(c.m)}</div><p class="note ed">${esc(c.n)}</p><div class="cbar">${BAR}</div></div></article>`;
+const add=(h,sel)=>{const g=$(sel);g.insertAdjacentHTML('beforeend',h);setEd();return g.lastElementChild};
+function setEd(){$$('.ed').forEach(e=>{e.contentEditable=editing;e.spellcheck=editing});$$('.slot').forEach(s=>s.classList.toggle('has',!!$('img',s).getAttribute('src')))}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2800)}
+function snapshot(){const c=deck.cloneNode(true);$$('[contenteditable]',c).forEach(e=>e.removeAttribute('contenteditable'));$$('[spellcheck]',c).forEach(e=>e.removeAttribute('spellcheck'));return c.innerHTML}
+function save(q){if(EXPORT)return;try{localStorage.setItem(KEY,snapshot());if(!q)toast('Saved in this browser')}catch(e){toast('Storage is full: images are too large to auto-save. Use Download Updated HTML to keep your work.')}}
+const later=()=>{clearTimeout(tmr);tmr=setTimeout(()=>save(true),500)};
+if(!EXPORT){let s=null;try{s=localStorage.getItem(KEY)}catch(e){}if(s)deck.innerHTML=s;else{$('#pgrid').innerHTML=PROJ.map(projHTML).join('');$('#cgrid').innerHTML=CERT.map(certHTML).join('')}}
+setEd();
+$$('.slide').forEach(s=>$$('.pp,.stamp',s).forEach((p,i)=>p.style.setProperty('--i',i)));
+
+/* scroll reveal + scroll spy */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('act')}),{threshold:.15});
+$$('.slide').forEach(x=>io.observe(x));
+const links=$$('.nl[data-s]');
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.dataset.s===e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+$$('.slide').forEach(x=>spy.observe(x));
+
+/* uploads */
+$('#file').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';if(!f||!f.type.startsWith('image/'))return toast('Choose an image file.');
+ const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1000/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+ let u;try{u=c.toDataURL('image/jpeg',.82)}catch(x){u=fr.result}$('img',target).src=u;target.classList.add('has');save();if(u.length>900000)toast('Large image: it may not auto-save. Download the HTML to be safe.')};im.src=fr.result};fr.readAsDataURL(f)});
+
+/* drawer */
+function openD(card){last=card;$('#dt').textContent=$('h3',card).textContent;const b=$('#db');b.innerHTML='';
+ $$('.det > div',card).forEach(src=>{const f=document.createElement('div');f.className='df';f.innerHTML=`<h4>${esc(src.dataset.k)}</h4><div class="ed"></div>`;const t=$('.ed',f);t.textContent=src.textContent;t.contentEditable=editing;t.oninput=()=>{src.textContent=t.textContent;later()};b.appendChild(f)});
+ document.body.classList.add('dopen');$('#drawer .btn').focus()}
+const closeD=()=>{document.body.classList.remove('dopen');last&&$('[data-act=view]',last)?.focus()};
+function copyText(t){return navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()}
+
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-act]');
+ if(!a){if(editing&&e.target.closest('a:not(.nl)'))e.preventDefault();return}
+ const act=a.dataset.act,card=a.closest('.pp');
+ if(a.tagName==='A'&&editing)e.preventDefault();
+ if(act==='link'){if(editing){const u=prompt('Link URL',a.getAttribute('href'));if(u){a.setAttribute('href',u);save()}}return}
+ if(act==='theme'){const d=document.documentElement;d.dataset.theme=d.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('tp_theme',d.dataset.theme)}catch(x){}}
+
+ else if(act==='edit'){editing=!editing;document.body.classList.toggle('editing',editing);a.textContent=editing?'Done Editing':'Edit Page';a.setAttribute('aria-pressed',editing);setEd();if(!editing)save(true)}
+ else if(act==='up'){target=a.closest('.slot');$('#file').click()}
+ else if(act==='rm'){const s=a.closest('.slot');$('img',s).removeAttribute('src');s.classList.remove('has');save()}
+ else if(act==='hideport'){$('#portrait').classList.toggle('off');save()}
+ else if(act==='addp'){add(projHTML({t:'New Project Title',tags:['Tag'],s:'Describe this project.',d:FIELDS.map(f=>'['+f+']')}),'#pgrid');save();toast('Project added')}
+ else if(act==='addc'){add(certHTML(CERT[0]),'#cgrid');save();toast('Certification added')}
+ else if(act==='dup'){card.after(card.cloneNode(true));setEd();save()}
+ else if(act==='del'){if(confirm('Delete this card?')){card.remove();save()}}
+ else if(act==='view')openD(card);
+ else if(act==='close')closeD();
+ else if(act==='copy'){const t=$('a.v',card).textContent.trim();copyText(t).catch(()=>{const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove()});toast('Email copied');a.textContent='Copied';setTimeout(()=>a.textContent='Copy email',1800)}
+ else if(act==='save')save();
+ else if(act==='reset'){if(confirm('Reset everything to the default content? Your edits and images will be erased.')){try{localStorage.removeItem(KEY)}catch(x){}location.reload()}}
+ else if(act==='export'){const b=new Blob([snapshotDoc()],{type:'text/html'}),u=URL.createObjectURL(b),l=document.createElement('a');l.href=u;l.download='index.html';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);toast('Downloaded clean HTML')}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeD()});
+document.addEventListener('input',()=>{if(editing)later()});
+
+function snapshotDoc(){
+ const d=document.documentElement.cloneNode(true);
+ $$('#bar,#toast,#file',d).forEach(n=>n.remove());
+ $$('[contenteditable]',d).forEach(n=>n.removeAttribute('contenteditable'));$$('[spellcheck]',d).forEach(n=>n.removeAttribute('spellcheck'));
+ d.querySelector('body').classList.remove('editing','dopen');
+ $$('.slot:not(.has)',d).forEach(s=>s.style.display='none');
+ $$('.portrait',d).forEach(p=>{if(!$('.slot.has',p))p.style.display='none'});
+ return '<!DOCTYPE html>\n'+d.outerHTML.replace('const EXPORT=false','const EXPORT=true');
+}
+if(EXPORT)$$('.eo,.slotbar').forEach(n=>n.remove());
+</script>
+</body>
+</html>
